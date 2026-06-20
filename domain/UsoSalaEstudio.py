@@ -2,8 +2,8 @@ from domain.Recurso import Recurso
 
 
 class UsoSalaEstudio(Recurso):
-    def __init__(self, multa, identificador, horas_atraso, factor_penalizacion):
-        super().__init__(multa, identificador, horas_atraso)
+    def __init__(self, identificador, horas_atraso, factor_penalizacion):
+        super().__init__(identificador, horas_atraso)
         self._factor_penalizacion: float = factor_penalizacion
 
     def calcular_penalizacion(self):
