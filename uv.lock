@@ -1,0 +1,23 @@
+version = 1
+revision = 3
+requires-python = ">=3.9"
+
+[[package]]
+name = "parcial1"
+version = "0.1.0"
+source = { virtual = "." }
+dependencies = [
+    { name = "valueobject" },
+]
+
+[package.metadata]
+requires-dist = [{ name = "valueobject", specifier = ">=1.0.3" }]
+
+[[package]]
+name = "valueobject"
+version = "1.0.3"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/06/a0/98994e07f18097d10eeb03c156bb79e8568dce2fc434a08037856ab1b904/valueobject-1.0.3.tar.gz", hash = "sha256:0db56028ee8da2349f888cfed844053b0c835d2675a76f1beb41791afd81cad0", size = 3404, upload-time = "2022-12-13T09:02:43.338Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/1a/67/3db084eaf286b3f7e2d3b34872aad305c72b987ffa18cb1a03e431855d2d/valueobject-1.0.3-py3-none-any.whl", hash = "sha256:a1ec4a925e24afc6850008ef13d953c8dbf0595b6962e597657e98152aff8bc6", size = 3833, upload-time = "2022-12-13T09:02:40.65Z" },
+]
